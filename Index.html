@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Guia simples e acessível sobre direitos digitais, leis da internet e dicas práticas para navegar com segurança.">
+    <title>Segurança e Direitos Digitais para Todos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Atalho para pessoas que navegam pelo teclado ou leitor de tela -->
+    <a href="#conteudo-principal" class="pular-conteudo">Pular direto para o conteúdo principal</a>
+
+    <!-- Barra de Acessibilidade -->
+    <div class="barra-acessibilidade" role="region" aria-label="Ferramentas de acessibilidade">
+        <div class="container barra-flex">
+            <span class="texto-barra">Acessibilidade:</span>
+            <div class="botoes-acessibilidade">
+                <button type="button" id="btn-aumentar" aria-label="Aumentar tamanho da letra">A+ Aumentar</button>
+                <button type="button" id="btn-diminuir" aria-label="Diminuir tamanho da letra">A- Diminuir</button>
+                <button type="button" id="btn-resetar" aria-label="Voltar letra ao tamanho original">A Tamanho
+                    Original</button>
+                <button type="button" id="btn-contraste" aria-pressed="false"
+                    aria-label="Ativar ou desativar modo de alto contraste">Alto Contraste</button>
+            </div>
+        </div>
+        <!-- Aviso falado automaticamente por leitores de tela ao mudar ajustes -->
+        <p id="aviso-acessibilidade" class="leitor-tela-apenas" aria-live="polite"></p>
+    </div>
+
+    <!-- Cabeçalho Principal -->
+    <header class="cabecalho">
+        <div class="container">
+            <h1>Segurança e Direitos Digitais</h1>
+            <p class="subtitulo">Entenda de forma simples quais são os seus direitos na internet e como proteger você e
+                sua família no dia a dia.</p>
+
+            <nav aria-label="Menu principal">
+                <ul class="menu-lista">
+                    <li><a href="#seus-direitos">Seus Direitos</a></li>
+                    <li><a href="#leis-internet">Leis que Protegem Você</a></li>
+                    <li><a href="#dicas-seguranca">Como se Proteger</a></li>
+                    <li><a href="#onde-pedir-ajuda">Onde Pedir Ajuda</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Conteúdo Principal -->
+    <main id="conteudo-principal" class="container">
+
+        <!-- Seção 1: Direitos na Internet e Redes Sociais -->
+        <section id="seus-direitos" class="secao">
+            <h2>1. Quais são os seus direitos na internet?</h2>
+            <p>Assim como na vida fora das telas, na internet e nas redes sociais você também tem direitos garantidos
+                por lei. Conheça os principais:</p>
+
+            <div class="grade-cartoes">
+                <article class="cartao">
+                    <h3><span aria-hidden="true">🔒</span> Direito à Privacidade</h3>
+                    <p>Suas mensagens privadas, fotos, áudios e histórico de navegação pertencem a você. Ninguém pode
+                        invadir suas contas ou divulgar suas conversas sem a sua autorização.</p>
+                </article>
+
+                <article class="cartao">
+                    <h3><span aria-hidden="true">📋</span> Controle sobre seus Dados</h3>
+                    <p>Antes de pedir seu nome, CPF, telefone ou endereço, qualquer site ou aplicativo precisa explicar
+                        claramente para que vai usar essas informações. Você pode pedir para ver ou apagar seus dados
+                        quando quiser.</p>
+                </article>
+
+                <article class="cartao">
+                    <h3><span aria-hidden="true">📱</span> Respeito nas Redes Sociais</h3>
+                    <p>Você tem direito de expressar sua opinião com respeito e também de ser protegido contra ofensas,
+                        ameaças, perseguições e perfis falsos usando seu nome ou foto.</p>
+                </article>
+
+                <article class="cartao">
+                    <h3><span aria-hidden="true">⚖️</span> Explicação sobre Bloqueios</h3>
+                    <p>Se uma rede social bloquear ou excluir sua conta, você tem o direito de saber o motivo claro e de
+                        pedir uma revisão caso tenha ocorrido algum engano.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Seção 2: Leis que Protegem Você -->
+        <section id="leis-internet" class="secao">
+            <h2>2. Leis que protegem você no Brasil</h2>
+            <p>Existem leis criadas especificamente para defender qualquer cidadão no ambiente digital. Veja o que cada
+                uma garante na prática:</p>
+
+            <div class="lista-leis">
+                <article class="cartao-lei">
+                    <h3>Lei Geral de Proteção de Dados (LGPD)</h3>
+                    <p><strong>O que garante:</strong> Protege suas informações pessoais. Impede que empresas vendam ou
+                        espalhem seu telefone, e-mail e documentos sem sua permissão. Se uma empresa vazar seus dados,
+                        ela pode ser punida.</p>
+                </article>
+
+                <article class="cartao-lei">
+                    <h3>Marco Civil da Internet</h3>
+                    <p><strong>O que garante:</strong> É como a "constituição" da internet no Brasil. Garante a
+                        liberdade de expressão, a proteção da sua privacidade e impede que a operadora de internet
+                        bloqueie sites ou deixe sua conexão lenta de propósito.</p>
+                </article>
+
+                <article class="cartao-lei">
+                    <h3>Leis contra Invasão e Golpes Digitais</h3>
+                    <p><strong>O que garante:</strong> Invadir celular, computador ou rede social de outra pessoa,
+                        clonar aplicativos de mensagens ou espalhar fotos e vídeos íntimos sem consentimento são crimes
+                        graves punidos pela Justiça.</p>
+                </article>
+
+                <article class="cartao-lei">
+                    <h3>Código de Defesa do Consumidor na Internet</h3>
+                    <p><strong>O que garante:</strong> Tudo o que você compra pela internet tem proteção. Se o produto
+                        vier com defeito, não for entregue ou se você simplesmente mudar de ideia, tem até 7 dias após o
+                        recebimento para devolver e receber seu dinheiro de volta.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Seção 3: Dicas Práticas de Segurança -->
+        <section id="dicas-seguranca" class="secao">
+            <h2>3. Como se manter seguro ao usar a internet</h2>
+            <p>Atitudes simples no dia a dia evitam a maior parte dos golpes e invasões:</p>
+
+            <ol class="lista-passos">
+                <li>
+                    <strong>Crie senhas fortes e diferentes:</strong> Evite datas de nascimento ou sequências como
+                    "123456". Use uma frase fácil de lembrar misturando letras maiúsculas, minúsculas e números, e não
+                    use a mesma senha em tudo.
+                </li>
+                <li>
+                    <strong>Ative a verificação em duas etapas:</strong> Ligue essa proteção extra no WhatsApp, no
+                    e-mail e nas redes sociais. Mesmo que alguém descubra sua senha, não conseguirá entrar sem o código
+                    enviado só para você.
+                </li>
+                <li>
+                    <strong>Desconfie de mensagens urgentes ou prêmios fáceis:</strong> Golpistas costumam fingir ser
+                    bancos, lojas ou parentes pedindo dinheiro rápido ou códigos por mensagem. Sempre ligue para a
+                    pessoa antes de fazer qualquer transferência.
+                </li>
+                <li>
+                    <strong>Cuidado com o que você publica:</strong> Evite postar fotos de documentos, cartões,
+                    passagens, placas de carro ou mostrar onde você mora e sua rotina em tempo real.
+                </li>
+                <li>
+                    <strong>Confira o endereço antes de clicar ou comprar:</strong> Antes de digitar senhas ou pagar
+                    algo, olhe bem o endereço do site no topo da tela para ter certeza de que não é uma página falsa
+                    imitando uma loja conhecida.
+                </li>
+            </ol>
+        </section>
+
+        <!-- Seção 4: Onde Pedir Ajuda -->
+        <section id="onde-pedir-ajuda" class="secao destaque-ajuda">
+            <h2>4. Caiu em um golpe ou teve seus direitos desrespeitados?</h2>
+            <p>Não tenha vergonha e aja rápido para reduzir prejuízos:</p>
+            <ul class="lista-ajuda">
+                <li><strong>Avise seu banco imediatamente:</strong> Se envolver dinheiro, cartões ou transferências,
+                    ligue para o telefone oficial do seu banco na mesma hora para bloquear contas e tentar recuperar o
+                    valor.</li>
+                <li><strong>Guarde provas:</strong> Tire fotos da tela (prints) mostrando mensagens, perfis, links e
+                    comprovantes antes que o golpista apague.</li>
+                <li><strong>Registre um Boletim de Ocorrência:</strong> Você pode registrar na delegacia mais próxima ou
+                    pela Delegacia Virtual da Polícia Civil do seu estado.</li>
+                <li><strong>Reclame sobre uso indevido de dados:</strong> Caso uma empresa insista em usar seus dados
+                    sem autorização, você pode registrar uma denúncia na Autoridade Nacional de Proteção de Dados (ANPD)
+                    ou no Procon.</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="rodape">
+        <div class="container">
+            <p>Guia Educativo de Segurança e Direitos Digitais — Informação clara e acessível para todos.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
